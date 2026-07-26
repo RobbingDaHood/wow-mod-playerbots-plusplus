@@ -1,0 +1,66 @@
+#
+# mod-party configuration
+#
+# Each .party role defines an ordered list of addclass bots. The player fills
+# the remaining slot. Add Bot5, Bot6, and so on to support larger parties.
+#
+# Commands are whispered from the player to the new bot in order. Use "||" to
+# separate messages; commas remain available inside playerbot strategy commands.
+#
+
+###############################################################################
+# GENERAL SETTINGS
+###############################################################################
+
+Party.Enabled = 1
+Party.ActionDelayMs = 250
+Party.BotLoginTimeoutMs = 30000
+Party.WhisperSeparator = "||"
+
+###############################################################################
+# PLAYER AS TANK
+###############################################################################
+
+Party.tank.Bot1.Class = priest
+Party.tank.Bot1.Commands = talents spec disc pve || co +heal,+save mana || nc +follow
+
+Party.tank.Bot2.Class = mage
+Party.tank.Bot2.Commands = talents spec frostfire pve || co +dps,+threat,+avoid aoe || nc +follow
+
+Party.tank.Bot3.Class = rogue
+Party.tank.Bot3.Commands = talents spec combat pve || co +dps,+behind,+threat,+avoid aoe || nc +follow
+
+Party.tank.Bot4.Class = hunter
+Party.tank.Bot4.Commands = talents spec mm pve || co +dps,+threat,+avoid aoe || nc +follow
+
+###############################################################################
+# PLAYER AS HEALER
+###############################################################################
+
+Party.healer.Bot1.Class = warrior
+Party.healer.Bot1.Commands = talents spec prot pve || co +tank,+tank assist,+avoid aoe || nc +follow
+
+Party.healer.Bot2.Class = mage
+Party.healer.Bot2.Commands = talents spec frostfire pve || co +dps,+threat,+avoid aoe || nc +follow
+
+Party.healer.Bot3.Class = rogue
+Party.healer.Bot3.Commands = talents spec combat pve || co +dps,+behind,+threat,+avoid aoe || nc +follow
+
+Party.healer.Bot4.Class = warlock
+Party.healer.Bot4.Commands = talents spec destro pve || co +dps,+threat,+avoid aoe || nc +follow
+
+###############################################################################
+# PLAYER AS DPS
+###############################################################################
+
+Party.dps.Bot1.Class = paladin
+Party.dps.Bot1.Commands = talents spec prot pve || co +tank,+tank assist,+avoid aoe || nc +follow
+
+Party.dps.Bot2.Class = priest
+Party.dps.Bot2.Commands = talents spec disc pve || co +heal,+save mana || nc +follow
+
+Party.dps.Bot3.Class = mage
+Party.dps.Bot3.Commands = talents spec frostfire pve || co +dps,+threat,+avoid aoe || nc +follow
+
+Party.dps.Bot4.Class = rogue
+Party.dps.Bot4.Commands = talents spec combat pve || co +dps,+behind,+threat,+avoid aoe || nc +follow
